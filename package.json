@@ -1,0 +1,33 @@
+{
+  "name": "opencode-projects-memory",
+  "version": "0.1.0",
+  "description": "Stated user memory, projects, hybrid document retrieval and read-only shared chats for OpenCode V2 (server, TUI and desktop plugin in one package).",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./server.js",
+    "./server": "./server.js",
+    "./tui": "./tui.js",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "server.js",
+    "tui.js",
+    "definition.js",
+    "memory.js",
+    "shared-session.js",
+    "rag.ts",
+    "README.md",
+    "gui/"
+  ],
+  "scripts": {
+    "test": "bun test test/*.test.ts",
+    "install:local": "./install.sh"
+  },
+  "optionalDependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  },
+  "engines": {
+    "bun": ">=1.2"
+  }
+}

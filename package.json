@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "description": "Stated user memory, projects, hybrid document retrieval and read-only shared chats for OpenCode V2 (server, TUI and desktop plugin in one package).",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hamuz-git/opencode-projects-memory.git"
+  },
   "type": "module",
   "exports": {
     ".": "./server.js",

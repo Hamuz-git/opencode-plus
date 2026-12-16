@@ -1,5 +1,7 @@
 # opencode-projects-memory
 
+Repo: https://github.com/Hamuz-git/opencode-projects-memory
+
 Un pacchetto plugin unico per **OpenCode V2** che aggiunge:
 
 - **memoria “stated-only”** globale e per progetto, iniettata nel contesto del modello;

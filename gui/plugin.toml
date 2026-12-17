@@ -1,5 +1,5 @@
-id = "projects"
-name = "Projects & memory"
+id = "opencode-plus"
+name = "opencode+"
 version = "0.1.0"
 contract = "1.15"
 description = "Projects, stated memory facts, document retrieval and read-only shared chats"

@@ -62,7 +62,7 @@ const rejected = {
 }
 
 export const definition = {
-  id: "opencode.memory",
+  id: "opencode.plus",
   methods: {
     list: {
       input: { type: "object", properties: { scope } },

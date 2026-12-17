@@ -4,7 +4,7 @@ set -euo pipefail
 
 root="$(cd "$(dirname "$0")" && pwd)"
 config="${OPENCODE_CONFIG_DIR:-$HOME/.config/opencode}"
-target="$config/plugins/opencode-projects-memory"
+target="$config/plugins/opencode-plus"
 
 mkdir -p "$target"
 find "$root" -maxdepth 1 -type f \
@@ -16,7 +16,7 @@ cp -f "$root/gui/locales/"*.json "$target/gui/locales/"
 
 # Desktop: load the Psychoscript GUI plugin directly from the user plugin folder, so it does not
 # depend on the server's plugin listing (which does not expose local plugins to every client).
-desktop="${XDG_DATA_HOME:-$HOME/.local/share}/opencode/plugins/projects"
+desktop="${XDG_DATA_HOME:-$HOME/.local/share}/opencode/plugins/opencode-plus"
 mkdir -p "$desktop/locales"
 cp -f "$root/gui/"*.js "$root/gui/plugin.toml" "$desktop/"
 cp -f "$root/gui/locales/"*.json "$desktop/locales/"

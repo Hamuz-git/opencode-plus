@@ -18,7 +18,7 @@ const label = (message) => {
 }
 
 export default {
-  id: "opencode.projects-memory.tui",
+  id: "opencode.plus.tui",
   setup: (ctx) => {
     const rpc = () => ctx.client.api.rpc(definition)
     const toast = (title, message, variant = "info") => ctx.ui.toast.show({ title, message, variant })
@@ -205,13 +205,13 @@ export default {
 
     ctx.keymap.layer(() => ({
       commands: [
-        { id: "projects-memory.memory", title: "Memory", slash: { name: "memory" }, run: memoryCommand },
-        { id: "projects-memory.docs", title: "Search documents", slash: { name: "docs", arguments: true }, run: docsCommand },
-        { id: "projects-memory.docs-index", title: "Index documents", slash: { name: "docs-index" }, run: docsIndexCommand },
-        { id: "projects-memory.projects", title: "Projects", slash: { name: "projects" }, run: projectsCommand },
-        { id: "projects-memory.shared", title: "Shared sessions (read-only)", slash: { name: "shared" }, run: sharedCommand },
-        { id: "projects-memory.share", title: "Share this session", slash: { name: "share" }, run: shareCommand },
-        { id: "projects-memory.unshare", title: "Unshare this session", slash: { name: "unshare" }, run: unshareCommand },
+        { id: "plus.memory", title: "Memory", slash: { name: "memory" }, run: memoryCommand },
+        { id: "plus.docs", title: "Search documents", slash: { name: "docs", arguments: true }, run: docsCommand },
+        { id: "plus.docs-index", title: "Index documents", slash: { name: "docs-index" }, run: docsIndexCommand },
+        { id: "plus.projects", title: "Projects", slash: { name: "projects" }, run: projectsCommand },
+        { id: "plus.shared", title: "Shared sessions (read-only)", slash: { name: "shared" }, run: sharedCommand },
+        { id: "plus.share", title: "Share this session", slash: { name: "share" }, run: shareCommand },
+        { id: "plus.unshare", title: "Unshare this session", slash: { name: "unshare" }, run: unshareCommand },
       ],
     }))
   },

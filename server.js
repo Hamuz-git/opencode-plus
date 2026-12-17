@@ -7,7 +7,7 @@ import { definition } from "./definition.js"
 import * as memory from "./memory.js"
 import { readSharedSessions, shareSession, unshareSession } from "./shared-session.js"
 
-const id = "opencode.projects-memory"
+const id = "opencode.plus"
 
 const str = (value, fallback = "") => (typeof value === "string" ? value : fallback)
 const mode = (result) => result.mode ?? "fulltext"

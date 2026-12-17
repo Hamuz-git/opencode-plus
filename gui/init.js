@@ -1,11 +1,11 @@
 // Projects & memory: project metadata, stated memory facts, hybrid document retrieval and shared
-// chats. All data comes from the server (project routes plus the `opencode.memory` plugin RPC), so
+// chats. All data comes from the server (project routes plus the `opencode.plus` plugin RPC), so
 // the plugin never reads the user's config directory directly.
 
 const plugin = require("@opencode/plugin");
 const views = require("./views");
 
-const RPC = "opencode.memory";
+const RPC = "opencode.plus";
 
 module.exports = plugin.defineWindow((ctx) => {
     const I18n = ctx.GetService("I18n");

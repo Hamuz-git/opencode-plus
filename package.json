@@ -1,11 +1,11 @@
 {
-  "name": "opencode-projects-memory",
-  "version": "0.1.0",
-  "description": "Stated user memory, projects, hybrid document retrieval and read-only shared chats for OpenCode V2 (server, TUI and desktop plugin in one package).",
+  "name": "opencode-plus",
+  "version": "0.2.0",
+  "description": "opencode+ — stated-only memory, projects, hybrid document retrieval and read-only shared chats for OpenCode V2 (server, TUI and desktop plugin in one package).",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Hamuz-git/opencode-projects-memory.git"
+    "url": "git+https://github.com/Hamuz-git/opencode-plus.git"
   },
   "type": "module",
   "exports": {
@@ -22,6 +22,8 @@
     "shared-session.js",
     "rag.ts",
     "README.md",
+    "install.sh",
+    "install.ps1",
     "gui/"
   ],
   "scripts": {

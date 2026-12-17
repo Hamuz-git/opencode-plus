@@ -13,6 +13,10 @@ A single plugin package for **OpenCode V2** that adds:
 
 It works with the **official** OpenCode installation: no fork and no rebuild.
 
+## Origins
+
+This plugin was written by OpenCode itself. OpenCode used its own plugin APIs to extend its official build without a fork — in other words, it improved itself. The author has more ideas in mind and will keep adding them here over time.
+
 ## Installation
 
 ```bash
@@ -76,3 +80,7 @@ Memory accepts **only facts the user explicitly stated** (`stated: true`), refus
 - `definition.js` — shared `opencode.memory` RPC contract.
 - `tui.js` — TUI slash commands and dialogs.
 - `gui/` — Psychoscript plugin for OpenCode Desktop.
+
+## Roadmap
+
+More ideas from the author are planned for this package. New features will be documented here as they are added.

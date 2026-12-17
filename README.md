@@ -1,7 +1,5 @@
 # opencode+
 
-Repository: https://github.com/Hamuz-git/opencode-plus
-
 `opencode+` is a single plugin package for **OpenCode V2**. It adds:
 
 - **stated-only memory**, global and per project, injected into the model's context;

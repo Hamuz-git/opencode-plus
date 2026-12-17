@@ -65,12 +65,6 @@ state/shared-sessions.json           shared chat registry
 
 Memory accepts **only facts the user explicitly stated** (`stated: true`), refuses sensitive categories and deletes only on an explicit request (`requested: true`).
 
-## Differences from the fork
-
-- It does not add top-level CLI subcommands such as `opencode docs ...`: the same operations are tools, slash commands and RPC methods.
-- A shared transcript is shown in a read-only dialog, not as a locked native TUI session route.
-- The plugin API is versioned: upgrading OpenCode may require a package update.
-
 ## Layout
 
 - `server.js` — context hook, tools, commands, RPC and document index.

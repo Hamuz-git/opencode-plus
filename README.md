@@ -11,8 +11,6 @@
 
 It runs on the **official** OpenCode installation: no fork and no rebuild. Your normal `opencode` binary keeps updating as usual.
 
-> The technical names use `opencode-plus` because GitHub and npm do not allow `+` in repository or package names. The brand is **opencode+**.
-
 ## Origins
 
 This plugin was written by OpenCode itself. OpenCode used its own plugin APIs to extend its official build without a fork — in other words, it improved itself. The author has more ideas in mind and will keep adding them here over time.
